@@ -122,7 +122,7 @@
   }
  ],
  "links": [],
- "modified": "2023-04-09 14:30:34.562001",
+ "modified": "2026-05-13 10:34:21.119301",
  "modified_by": "Administrator",
  "module": "Rasiin Design",
  "name": "Home Page",
@@ -143,13 +143,16 @@
    "write": 1
   },
   {
+   "create": 1,
+   "delete": 1,
    "email": 1,
    "export": 1,
    "print": 1,
    "read": 1,
    "report": 1,
    "role": "All",
-   "share": 1
+   "share": 1,
+   "write": 1
   }
  ],
  "sort_field": "modified",
